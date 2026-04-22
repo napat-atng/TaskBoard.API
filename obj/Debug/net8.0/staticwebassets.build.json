@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "Hash": "vYilIkDPRrFpldABt2vlK1b7yoM43+REFDc9ijzSKfw=",
+  "Source": "TaskBoard.API",
+  "BasePath": "_content/TaskBoard.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "TaskBoard.API\\wwwroot",
+      "Source": "TaskBoard.API",
+      "ContentRoot": "C:\\Users\\LENOVO\\Downloads\\TaskBoard\\TaskBoard\\TaskBoard.API\\wwwroot\\",
+      "BasePath": "_content/TaskBoard.API",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\LENOVO\\Downloads\\TaskBoard\\TaskBoard\\TaskBoard.API\\wwwroot\\css\\style.css",
+      "SourceId": "TaskBoard.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\LENOVO\\Downloads\\TaskBoard\\TaskBoard\\TaskBoard.API\\wwwroot\\",
+      "BasePath": "_content/TaskBoard.API",
+      "RelativePath": "css/style.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\style.css"
+    },
+    {
+      "Identity": "C:\\Users\\LENOVO\\Downloads\\TaskBoard\\TaskBoard\\TaskBoard.API\\wwwroot\\index.html",
+      "SourceId": "TaskBoard.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\LENOVO\\Downloads\\TaskBoard\\TaskBoard\\TaskBoard.API\\wwwroot\\",
+      "BasePath": "_content/TaskBoard.API",
+      "RelativePath": "index.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    },
+    {
+      "Identity": "C:\\Users\\LENOVO\\Downloads\\TaskBoard\\TaskBoard\\TaskBoard.API\\wwwroot\\js\\app.js",
+      "SourceId": "TaskBoard.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\LENOVO\\Downloads\\TaskBoard\\TaskBoard\\TaskBoard.API\\wwwroot\\",
+      "BasePath": "_content/TaskBoard.API",
+      "RelativePath": "js/app.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\app.js"
+    }
+  ]
+}
